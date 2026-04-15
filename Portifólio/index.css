@@ -1,0 +1,171 @@
+/* Resetar estilo padrão do html */
+*,*::before, *::after { box-sizing: border-box; margin: 0; padding: 0; } 
+ 
+
+/* Variáveis de Cor */
+  :root { 
+    --texto: #e8ede9;
+    --deselecionado: #7a9e8a;
+    --borda: #ffffff46;
+    --principal: #53814c;
+    --contraste: #375133;
+    --titulo: #ffa500;
+    
+  }
+
+
+  /* propriedade do scroll da página */
+html { scroll-behavior: smooth; }
+
+
+body{
+    color:var(--texto);
+    /* background-color:#0C1C24; */
+    font-family: "IBM Plex Serif", serif;
+    /* gradiente de fundo da página */
+    background: linear-gradient(160deg, #0c1c24 0%, #0f2a1e 40%, #0a1f18 70%, #0c1c24 100%);
+    padding: 16px;
+}
+
+main{
+    padding-top: 16px;
+}
+
+nav{
+    /* fixado na tela */
+    position: fixed;
+    background-color: var(--contraste);
+    top: 12px;
+    /* faz o nav começar na metade da página */
+    left: 50%;
+    /* colocar a barra à frente do restante da página */
+    z-index: 10;
+    /* centraliza o meio do nav na página */
+    transform: translateX(-50%);
+    width: fit-content;
+    border-radius:999px;
+}
+
+/* características dos botões */
+ul{
+    display: flex;
+    gap: 8px;
+    list-style-type: none;
+    align-items: center;
+    padding: 2px;
+    
+}
+
+/* classe do texto */
+.nomejogos{
+    font-size: 20px;
+    color: var(--titulo)
+}
+
+/* características do li especificamente dentro do header */
+header li{
+    width:160px;
+    text-align: center;
+    padding: 12px 16px;
+    border-radius: 999px;
+}
+
+/* características do cursor ao passar sobre o nav */
+header li:hover{
+    background-color: var(--principal);
+    cursor: pointer;
+    
+}
+
+/* margem para o top */
+main{
+    margin-top: 32px;
+}
+
+/* alinhamento central da section */
+section{
+    text-align: center;
+}
+
+/* características do texto a */
+a{
+    color: var(--texto);
+    text-decoration: none;
+    cursor: pointer;
+    font-size: 18px;
+    
+}
+
+/* classe com as informações na foto no main */
+.foto{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    border: 10px solid var(--principal);
+    
+}
+
+
+
+/* classe com as caracteríscas das imagens dos jogos */
+.fotojogos{
+
+    width: 400px;
+    height: 400px;
+}
+
+/* efeito ao passar mouse em cima das imagens ou texto dos jogos */
+.fotojogos:hover{
+    opacity: 0.7;
+}
+
+/* características do título dp section jogos */
+h1{
+    margin-top: 16px;
+    color: var(--titulo);
+    font-size:52px ;
+    
+}
+
+/* características do texto do section jogos */
+p{
+    margin-top: 16px;
+    font-size: 16px;
+}
+
+/* classe com as características das imagens da section jogos */
+.jogos{
+    
+    display: grid;
+    /* criando duas colunas */
+    grid-template-columns: 1fr 1fr;
+    /* máximp que o grid vai ocupar */
+    max-width: 1000px;
+    margin: 28px auto;
+    gap: 88px;
+}
+
+/* Define tamanho do link igual a imagem */
+.tamanhoLink{
+    width: fit-content;
+}
+
+
+/* caracterísiticas do footer */
+footer{
+    margin-top: 120px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+/* classe com as informações das imagens links de contato */
+.fotolink{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+/* efeito ao passar o mouse em cima das imagem dos contatos */
+.fotolink:hover{
+opacity: 0.7;
+}
